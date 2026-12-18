@@ -25,7 +25,7 @@ Software engineer based in **Germany**, focused on **computer vision and machine
 
 - **Real-Time Pothole Detection Across Diverse Road Conditions Using Attention-Enhanced YOLOv12.** *IEEE ICET 2025*, first author. [DOI: 10.1109/ICET66147.2025.11321439](https://doi.org/10.1109/ICET66147.2025.11321439)
 - **Handwriting Biometrics for Parkinson's Disease Detection Using Deep Learning.** *IEEE ICET 2025*, co-author. [DOI: 10.1109/ICET66147.2025.11321457](https://doi.org/10.1109/ICET66147.2025.11321457)
-- **M.Sc. thesis: Architecting and Evaluating Decision Support Systems for Video Game Development** (grade 87/100). I led the concept, requirements, system architecture and evaluation design, and coordinated a three-person team.
+- **M.Sc. thesis: Architecting and Evaluating AI-Driven Decision Support Systems for Video Game Development** (2026, grade 87/100). [Read the thesis (PDF)](https://00f86079-2dbe-402f-bd3e-5305f733a1c9.filesusr.com/ugd/15a8f3_c7e597876fed4bd98f46b58d14793ec4.pdf). I led the concept, requirements, system architecture and evaluation design, and coordinated a three-person team.
 
 ## 📫 Find me
 
