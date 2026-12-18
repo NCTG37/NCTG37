@@ -9,9 +9,9 @@ Software engineer based in **Germany**, focused on **computer vision and machine
 
 ## 🔧 Tech
 
-**Languages:** Python · C# · C++ · SQL · JavaScript
-**ML / CV:** PyTorch · TensorFlow · Ultralytics YOLO · Hugging Face · NumPy · pandas · Matplotlib · CUDA (GPU training)
-**Game dev:** Unity · Unreal Engine (Blueprints)
+**Languages:** Python · C# · C++ · SQL · JavaScript  
+**ML / CV:** PyTorch · TensorFlow · Ultralytics YOLO · Hugging Face · NumPy · pandas · Matplotlib · CUDA (GPU training)  
+**Game dev:** Unity · Unreal Engine (Blueprints)  
 **Tools:** Jupyter · Google Colab · Kaggle · Weights & Biases · Git · VS Code · PyCharm
 
 ## 🚀 Projects
