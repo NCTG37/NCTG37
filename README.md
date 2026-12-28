@@ -23,7 +23,7 @@ Software engineer based in **Germany**, focused on **computer vision and machine
 
 ## 🎮 Game testing
 
-- **Volunteer playtester, closed alpha and beta** for two indie games: a released narrative adventure and an upcoming turn-based tactical RPG. Reported bugs and gave design feedback to the developers through Discord.
+- **Volunteer playtester, closed alpha and beta** for two indie games: [Cats and the Other Lives](https://store.steampowered.com/app/1360390/Cats_and_the_Other_Lives/) (Cultic Games, 2022) and an upcoming turn-based tactical RPG. Reported bugs and gave design feedback to the developers through Discord.
 
 ## 📚 Research
 
