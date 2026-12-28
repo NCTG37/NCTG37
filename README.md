@@ -3,7 +3,7 @@
 Software engineer based in **Germany**, focused on **computer vision and machine learning**, with a background in **game development**.
 
 - 🎓 M.Sc. Software Engineering, University of Europe for Applied Sciences, Potsdam (2026)
-- 🎮 B.A. Digital Game Design, Bahçeşehir University, Istanbul (High Honours)
+- 🎮 B.A. Digital Game Design, Bahçeşehir University, Istanbul (GPA 3.77/4, High Honours in all eight semesters)
 - 📄 Two IEEE conference papers (ICET 2025) on deep learning for computer vision and healthcare
 - 💼 Open to junior roles in computer vision / ML, software engineering and game development. Eligible to work in Germany, no visa sponsorship needed.
 
