@@ -23,7 +23,7 @@ Software engineer based in **Germany**, focused on **computer vision and machine
 
 **University game projects** (B.Sc. Digital Game Design, teams of four, no longer in development):
 
-- **Project Shuriken** (Unreal Engine, Blueprints): a stealth ninja game prototype we made as our graduation project. I was one of the programmers.
+- **Soul Bound**, prototype name Project Shuriken (Unreal Engine, Blueprints): a stealth ninja game prototype we made as our graduation project. I was one of the programmers.
 - **Kart Game** (Unity, C#): a multiplayer go-kart game with peer-to-peer networking. I was one of the programmers.
 - **Sound Game** (Unity, C#): a top-down dungeon crawler designed for players with hearing difficulties. I was UI designer and one of the programmers.
 
