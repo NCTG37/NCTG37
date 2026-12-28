@@ -39,4 +39,4 @@ Software engineer based in **Germany**, focused on **computer vision and machine
 
 ## 📫 Find me
 
-[LinkedIn](https://www.linkedin.com/in/fahrettin-u%C4%9Fur-altun-b652841b7) · [Portfolio](https://fahrettinugur100.wixsite.com/fahrenheit)
+[LinkedIn](https://www.linkedin.com/in/fahrettin-u%C4%9Fur-altun-b652841b7) · [Portfolio](https://nctg37.github.io/)
