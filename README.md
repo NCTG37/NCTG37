@@ -3,7 +3,7 @@
 Software engineer based in **Germany**, focused on **computer vision and machine learning**, with a background in **game development**.
 
 - 🎓 M.Sc. Software Engineering, University of Europe for Applied Sciences, Potsdam (2026)
-- 🎮 B.Sc. Digital Game Design, Bahçeşehir University, Istanbul (High Honours)
+- 🎮 B.A. Digital Game Design, Bahçeşehir University, Istanbul (High Honours)
 - 📄 Two IEEE conference papers (ICET 2025) on deep learning for computer vision and healthcare
 - 💼 Open to junior roles in computer vision / ML, software engineering and game development. Eligible to work in Germany, no visa sponsorship needed.
 
@@ -21,7 +21,7 @@ Software engineer based in **Germany**, focused on **computer vision and machine
 | [**pothole-detection-yolov12**](https://github.com/NCTG37/pothole-detection-yolov12) | Pothole detection and severity classification with YOLOv12n: data conversion, stratified splitting, training and evaluation. My original experiment for the IEEE ICET 2025 paper. |
 | [**Fog of War**](https://github.com/NCTG37/FogOfWar-Devlog) | Turn-based hex-grid tank game in Unity 6 / C#, adapted from a tabletop game our team designed. I'm the sole programmer. Source is private; the devlog is public. |
 
-**University game projects** (B.Sc. Digital Game Design, teams of four, no longer in development):
+**University game projects** (B.A. Digital Game Design, teams of four, no longer in development):
 
 - **Soul Bound**, prototype name Project Shuriken (Unreal Engine, Blueprints): a ninja game prototype that mixes stealth and action roguelike, made as our graduation project. I was one of the programmers.
 - **Kart Game** (Unity, C#): a multiplayer go-kart game with peer-to-peer networking. I was one of the programmers.
