@@ -21,6 +21,10 @@ Software engineer based in **Germany**, focused on **computer vision and machine
 | [**pothole-detection-yolov12**](https://github.com/NCTG37/pothole-detection-yolov12) | Pothole detection and severity classification with YOLOv12n: data conversion, stratified splitting, training and evaluation. My original experiment for the IEEE ICET 2025 paper. |
 | [**Fog of War**](https://github.com/NCTG37/FogOfWar-Devlog) | Turn-based hex-grid tank game in Unity 6 / C#, adapted from a tabletop game our team designed. I'm the sole programmer. Source is private; the devlog is public. |
 
+## 🎮 Game testing
+
+- **Volunteer playtester, closed alpha and beta** for two indie games by independent studios. Reported bugs and gave design feedback to the developers through Discord.
+
 ## 📚 Research
 
 - **Real-Time Pothole Detection Across Diverse Road Conditions Using Attention-Enhanced YOLOv12.** *IEEE ICET 2025*, first author. [DOI: 10.1109/ICET66147.2025.11321439](https://doi.org/10.1109/ICET66147.2025.11321439)
